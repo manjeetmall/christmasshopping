@@ -7,7 +7,7 @@
 <title><?= htmlspecialchars($title ?? $site['domain'].' | Christmas Decor, Lights & Gifts in the USA') ?></title>
 <meta name="description" content="<?= htmlspecialchars($desc ?? 'Shop Christmas trees, lights, ornaments and gifts. Transparent prices in USD, clear shipping and a 30-day return policy.') ?>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="shortcut icon" href="/assets/img/img1.png" type="image/x-icon">
+<link rel="shortcut icon" href="/images/img1.png" type="image/x-icon">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
